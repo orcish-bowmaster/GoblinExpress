@@ -1,0 +1,12 @@
+package-as: GoblinExpress
+enable-nolib-creation: no
+license-output: LICENSE
+
+move-folders:
+  GoblinExpress/GoblinExpress: GoblinExpress
+
+ignore:
+  - .github
+  - .gitignore
+  - docs
+  - README.md

@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: GoblinExpress
+## Notes: Fast, zero-dependency mailbox Open All, Gold Only, smart alt material routing, COD safety, and mail ledger for WoW Forever. /gexpress
+## IconTexture: Interface\AddOns\GoblinExpress\Media\GoblinExpress
+## Version: 0.1.0
+## Author: orcish-bowmaster
+## X-Part-Of: GoblinWorks
+## Category: Inventory
+## SavedVariables: GoblinExpressDB
+## AddonCompartmentFunc: GoblinExpress_OnAddonCompartmentClick
+
+Core.lua
+Inbox.lua
+Router.lua
+UI.lua
